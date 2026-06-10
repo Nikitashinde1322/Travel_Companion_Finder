@@ -22,3 +22,20 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+# IntelliJ
+.idea/
+
+# Spring Boot
+backend/target/
+
+# React
+frontend/node_modules/
+node_modules/
+frontend/dist/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

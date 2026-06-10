@@ -1,0 +1,24 @@
+package com.travelbuddy.dto;
+
+import com.travelbuddy.enums.Role;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class AuthResponseDto {
+
+    private Long id;
+
+    private String name;
+
+    private String email;
+
+    private Role role;
+
+    private String token;
+
+    private String message;
+}
